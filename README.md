@@ -12,7 +12,7 @@ python -m pip install ortools==9.15.6755
 Run the scheduler on a survey file (CSV):
 
 ```bash
-python mathily_er_scheduler_beginner.py survey.txt --out results --method weighted --seconds-per-stage 300 --workers 8 --seed 42
+python mathily_er_scheduler_beginner.py survey.csv --out results --method weighted --seconds-per-stage 300 --workers 8 --seed 42
 ```
 
 Choose a new `--out` folder for each run. The script refuses to overwrite an existing one.
