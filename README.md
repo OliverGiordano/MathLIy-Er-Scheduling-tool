@@ -9,7 +9,7 @@ Install the dependency (Python 3.13 and OR-Tools 9.15 were used for the paper):
 python -m pip install ortools==9.15.6755
 ```
 
-Run the scheduler on a survey file (TXT, TSV, or CSV):
+Run the scheduler on a survey file (CSV):
 
 ```bash
 python mathily_er_scheduler_beginner.py survey.txt --out results --method weighted --seconds-per-stage 300 --workers 8 --seed 42
